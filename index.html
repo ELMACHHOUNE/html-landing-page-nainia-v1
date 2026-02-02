@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nainia — Artfully Crafted Essentials</title>
+    <meta
+      name="description"
+      content="Nainia crafts timeless home & body essentials with natural materials and thoughtful design. Elevate the everyday."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Tailwind CDN config: extend with Nainia palette and fonts
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nainia: {
+                50: "#F9F8F6",
+                100: "#EFE9E3",
+                200: "#D9CFC7",
+                300: "#C9B59C",
+              },
+            },
+            fontFamily: {
+              sans: [
+                "Inter",
+                "system-ui",
+                "Segoe UI",
+                "Roboto",
+                "Helvetica",
+                "Arial",
+                "sans-serif",
+              ],
+              serif: ["Cormorant Garamond", "Georgia", "serif"],
+            },
+            boxShadow: {
+              subtle: "0 1px 2px rgba(0,0,0,.05)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-nainia-50 text-stone-800 font-sans">
+    <!-- Header / Navigation -->
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 bg-nainia-50/80 backdrop-blur border-b border-nainia-100/60"
+    >
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex h-16 items-center justify-between">
+          <a
+            href="#hero"
+            class="flex items-center gap-2 group"
+            aria-label="Nainia home"
+          >
+            <span
+              class="font-serif text-2xl tracking-wide text-stone-900 group-hover:text-stone-700"
+              >Nainia</span
+            >
+          </a>
+          <nav class="hidden md:flex items-center gap-8 text-stone-700">
+            <a href="#collections" class="hover:text-stone-900">Collections</a>
+            <a href="#story" class="hover:text-stone-900">Our Story</a>
+            <a href="#features" class="hover:text-stone-900">Craft</a>
+            <a href="#testimonials" class="hover:text-stone-900">Reviews</a>
+          </nav>
+          <div class="flex items-center gap-3">
+            <a
+              href="#collections"
+              class="hidden md:inline-flex rounded-full bg-nainia-300 text-white px-4 py-2 text-sm font-semibold shadow-subtle hover:bg-[#b89d7f] focus:outline-none focus:ring-2 focus:ring-stone-600 focus:ring-offset-2 focus:ring-offset-nainia-50"
+              >Shop now</a
+            >
+            <button
+              class="md:hidden js-menu-button inline-flex items-center justify-center rounded-md p-2 text-stone-700 hover:bg-nainia-100 focus:outline-none focus:ring-2 focus:ring-stone-600"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+              aria-label="Toggle navigation"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        id="mobile-nav"
+        class="md:hidden hidden border-t border-nainia-100 bg-nainia-50/95"
+      >
+        <div class="mx-auto max-w-7xl px-6 py-4 grid gap-3 text-stone-800">
+          <a href="#collections" class="py-2 px-3 rounded hover:bg-nainia-100"
+            >Collections</a
+          >
+          <a href="#story" class="py-2 px-3 rounded hover:bg-nainia-100"
+            >Our Story</a
+          >
+          <a href="#features" class="py-2 px-3 rounded hover:bg-nainia-100"
+            >Craft</a
+          >
+          <a href="#testimonials" class="py-2 px-3 rounded hover:bg-nainia-100"
+            >Reviews</a
+          >
+          <a
+            href="#newsletter"
+            class="py-2 px-3 rounded bg-nainia-300 text-white hover:bg-[#b89d7f]"
+            >Join newsletter</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section
+      id="hero"
+      class="relative pt-28 md:pt-32 pb-20 bg-gradient-to-b from-nainia-50 to-nainia-100"
+    >
+      <div
+        class="mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="reveal opacity-0 translate-y-4 transition-all duration-700">
+          <h1
+            class="font-serif text-4xl md:text-6xl text-stone-900 leading-tight"
+          >
+            Elevate the everyday
+          </h1>
+          <p class="mt-4 text-lg text-stone-700 max-w-xl">
+            Nainia crafts timeless home & body essentials with natural
+            materials, warm tones, and thoughtful details. Designed to bring
+            calm beauty to your daily rituals.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a
+              href="#collections"
+              class="inline-flex rounded-full bg-nainia-300 text-white px-5 py-3 text-sm font-semibold shadow-subtle hover:bg-[#b89d7f] focus:outline-none focus:ring-2 focus:ring-stone-600 focus:ring-offset-2 focus:ring-offset-nainia-50"
+              >Shop the collection</a
+            >
+            <a
+              href="#story"
+              class="inline-flex rounded-full border border-stone-300 text-stone-800 px-5 py-3 text-sm font-semibold hover:bg-nainia-50"
+              >Our story</a
+            >
+          </div>
+          <div class="mt-10 flex items-center gap-6 text-sm text-stone-600">
+            <div class="flex items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 text-nainia-300"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  d="M2 10a8 8 0 1116 0A8 8 0 012 10zm8-3a1 1 0 00-.894.553l-3 6A1 1 0 007 14h6a1 1 0 00.894-1.447l-3-6A1 1 0 0010 7z"
+                />
+              </svg>
+              <span>Natural materials</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 text-nainia-300"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 14.93a.75.75 0 01-1.5 0V7.07a.75.75 0 011.5 0v9.86z"
+                />
+              </svg>
+              <span>Thoughtful design</span>
+            </div>
+          </div>
+        </div>
+        <div class="reveal opacity-0 translate-y-4 transition-all duration-700">
+          <img
+            src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop"
+            alt="Warm, minimal home arrangement with neutral tones"
+            class="w-full h-[420px] object-cover rounded-2xl shadow-subtle border border-nainia-100"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-16 bg-nainia-50">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid md:grid-cols-3 gap-6">
+          <div
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-100 bg-white/70 p-6"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="h-10 w-10 rounded-full bg-nainia-300/20 grid place-items-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-nainia-300"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path d="M12 2l3 7h7l-5.5 4 2 7-6-4.5L6.5 20l2-7L3 9h7z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl text-stone-900">Natural palette</h3>
+            </div>
+            <p class="mt-3 text-stone-700">
+              A calming spectrum of warm neutrals—linen, sand, taupe, and
+              caramel—crafted to pair seamlessly across your space.
+            </p>
+          </div>
+          <div
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-100 bg-white/70 p-6"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="h-10 w-10 rounded-full bg-nainia-300/20 grid place-items-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-nainia-300"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path d="M4 4h16v2H4zm0 7h16v2H4zm0 7h16v2H4z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl text-stone-900">
+                Thoughtful details
+              </h3>
+            </div>
+            <p class="mt-3 text-stone-700">
+              From balanced proportions to tactile finishes, every piece is
+              designed to feel as good as it looks.
+            </p>
+          </div>
+          <div
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-100 bg-white/70 p-6"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="h-10 w-10 rounded-full bg-nainia-300/20 grid place-items-center"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-nainia-300"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path d="M12 3l9 4-9 4-9-4 9-4zm0 9l9 4-9 4-9-4 9-4z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-xl text-stone-900">
+                Responsible craft
+              </h3>
+            </div>
+            <p class="mt-3 text-stone-700">
+              Made in small batches with mindful sourcing and ethical production
+              practices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section id="story" class="py-20 bg-nainia-100">
+      <div
+        class="mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="reveal opacity-0 translate-y-4 transition-all duration-700">
+          <img
+            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1600&auto=format&fit=crop"
+            alt="Artisan hands crafting with warm-toned materials"
+            class="w-full h-[380px] object-cover rounded-2xl border border-nainia-200"
+            loading="lazy"
+          />
+        </div>
+        <div class="reveal opacity-0 translate-y-4 transition-all duration-700">
+          <h2 class="font-serif text-3xl md:text-4xl text-stone-900">
+            The Nainia way
+          </h2>
+          <p class="mt-4 text-stone-700">
+            We believe in quiet luxury—pieces that bring a sense of ease and
+            harmony to your routines. Our design language is warm, minimal, and
+            enduring. We work with natural palettes and honest materials to
+            create essentials you’ll reach for daily.
+          </p>
+          <p class="mt-4 text-stone-700">
+            Nainia is an invitation to slow down and savor the small moments:
+            the scent of a freshly lit candle, the feel of a hand-thrown cup,
+            the softness of a woven towel. It’s beauty that lives with you—not
+            apart from you.
+          </p>
+          <a
+            href="#collections"
+            class="mt-6 inline-flex rounded-full bg-stone-900 text-nainia-50 px-5 py-3 text-sm font-semibold hover:bg-stone-800"
+            >Explore pieces</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections / Products -->
+    <section id="collections" class="py-20 bg-nainia-50">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="flex items-end justify-between">
+          <h2 class="font-serif text-3xl md:text-4xl text-stone-900">
+            Featured collection
+          </h2>
+          <a
+            href="#"
+            class="hidden md:inline text-sm text-stone-700 hover:text-stone-900"
+            >View all</a
+          >
+        </div>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1600&auto=format&fit=crop"
+              alt="Hand-poured candle in neutral vessel"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Amber Candle</h3>
+              <p class="mt-1 text-stone-600">Warm notes of cedar and vanilla</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$42</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 2 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1600&auto=format&fit=crop"
+              alt="Stoneware mug in soft taupe color"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Stoneware Mug</h3>
+              <p class="mt-1 text-stone-600">Hand-thrown, satin glaze</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$28</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1582582429416-76a1b2f69cf0?q=80&w=1600&auto=format&fit=crop"
+              alt="Woven towel folded on wooden surface"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Woven Towel</h3>
+              <p class="mt-1 text-stone-600">Soft, absorbent cotton-linen</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$24</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 4 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1559339352-11a072963f65?q=80&w=1600&auto=format&fit=crop"
+              alt="Minimal wall art with warm neutral tones"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Neutral Print</h3>
+              <p class="mt-1 text-stone-600">Limited edition giclée</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$58</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 5 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1470093851219-69951fcbb533?q=80&w=1600&auto=format&fit=crop"
+              alt="Caramel-toned leather journal"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Leather Journal</h3>
+              <p class="mt-1 text-stone-600">Vegetable-tanned, refillable</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$64</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 6 -->
+          <article
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-2xl border border-nainia-100 bg-white overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1533139950557-44a092c284b0?q=80&w=1600&auto=format&fit=crop"
+              alt="Neutral-toned throw blanket on sofa"
+              class="h-56 w-full object-cover"
+              loading="lazy"
+            />
+            <div class="p-5">
+              <h3 class="font-serif text-xl text-stone-900">Soft Throw</h3>
+              <p class="mt-1 text-stone-600">Cozy evenings, subtle texture</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="font-semibold text-stone-900">$78</span>
+                <button
+                  class="rounded-full bg-nainia-300 text-white px-4 py-2 text-sm hover:bg-[#b89d7f]"
+                >
+                  View
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-nainia-100">
+      <div class="mx-auto max-w-7xl px-6">
+        <h2 class="font-serif text-3xl md:text-4xl text-stone-900">
+          What customers say
+        </h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <blockquote
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-200 bg-white/70 p-6 text-stone-800"
+          >
+            “Nainia pieces have transformed my home—everything feels calmer.”
+            <footer class="mt-3 text-sm text-stone-600">— Ava R.</footer>
+          </blockquote>
+          <blockquote
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-200 bg-white/70 p-6 text-stone-800"
+          >
+            “Beautiful quality and a palette that goes with everything.”
+            <footer class="mt-3 text-sm text-stone-600">— Mateo L.</footer>
+          </blockquote>
+          <blockquote
+            class="reveal opacity-0 translate-y-4 transition-all duration-700 rounded-xl border border-nainia-200 bg-white/70 p-6 text-stone-800"
+          >
+            “I love the small-batch feel—each item is special.”
+            <footer class="mt-3 text-sm text-stone-600">— Hana K.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section id="newsletter" class="py-16 bg-nainia-50">
+      <div class="mx-auto max-w-3xl px-6 text-center">
+        <h2 class="font-serif text-3xl text-stone-900">
+          Join the Nainia circle
+        </h2>
+        <p class="mt-3 text-stone-700">
+          Be the first to know about new drops, limited runs, and notes on
+          living well. No spam, ever.
+        </p>
+        <form
+          id="newsletter-form"
+          class="mt-6 flex flex-col sm:flex-row gap-3 justify-center"
+        >
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="you@example.com"
+            class="w-full sm:w-80 rounded-full border border-stone-300 bg-white/80 px-4 py-3 text-stone-800 placeholder-stone-500 focus:outline-none focus:ring-2 focus:ring-stone-600"
+            aria-label="Email address"
+          />
+          <button
+            type="submit"
+            class="rounded-full bg-stone-900 text-nainia-50 px-6 py-3 font-semibold hover:bg-stone-800"
+          >
+            Subscribe
+          </button>
+        </form>
+        <p
+          id="newsletter-feedback"
+          class="mt-3 text-sm text-stone-700 hidden"
+          role="status"
+        >
+          Thanks! Please check your inbox to confirm.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-nainia-200 text-stone-800">
+      <div class="mx-auto max-w-7xl px-6 py-12 grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="font-serif text-2xl text-stone-900">Nainia</div>
+          <p class="mt-3 text-stone-700">
+            Warm minimal essentials for home & self, crafted with care.
+          </p>
+        </div>
+        <nav>
+          <div class="font-semibold text-stone-900">Explore</div>
+          <ul class="mt-3 space-y-2 text-stone-700">
+            <li>
+              <a href="#collections" class="hover:text-stone-900"
+                >Collections</a
+              >
+            </li>
+            <li><a href="#story" class="hover:text-stone-900">Our Story</a></li>
+            <li><a href="#features" class="hover:text-stone-900">Craft</a></li>
+          </ul>
+        </nav>
+        <nav>
+          <div class="font-semibold text-stone-900">Support</div>
+          <ul class="mt-3 space-y-2 text-stone-700">
+            <li>
+              <a href="#newsletter" class="hover:text-stone-900">Newsletter</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-stone-900">Shipping & returns</a>
+            </li>
+            <li><a href="#" class="hover:text-stone-900">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <div class="font-semibold text-stone-900">Palette</div>
+          <div class="mt-3 flex gap-3">
+            <span
+              class="h-8 w-8 rounded-full border"
+              style="background: #f9f8f6"
+              title="#F9F8F6"
+            ></span>
+            <span
+              class="h-8 w-8 rounded-full border"
+              style="background: #efe9e3"
+              title="#EFE9E3"
+            ></span>
+            <span
+              class="h-8 w-8 rounded-full border"
+              style="background: #d9cfc7"
+              title="#D9CFC7"
+            ></span>
+            <span
+              class="h-8 w-8 rounded-full border"
+              style="background: #c9b59c"
+              title="#C9B59C"
+            ></span>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-nainia-100">
+        <div
+          class="mx-auto max-w-7xl px-6 py-6 text-sm text-stone-600 flex flex-wrap items-center justify-between"
+        >
+          <p>© <span id="year"></span> Nainia. All rights reserved.</p>
+          <p>Made with Tailwind CSS.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
